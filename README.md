@@ -2,7 +2,7 @@
 
 This repo contains verilog code and tests for my 8-bit Successive Approximation Register Analog-to-Digital Converter (SAR ADC) ASIC.
 
-![alt text](../images/gds_render.png)
+![alt text](images/gds_render.png)
 
 ## What's an SAR-ADC?
 
