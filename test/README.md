@@ -10,7 +10,7 @@ An ADC is a device that converts a continuous analog signal (e.g voltage from a 
 
 A Successive Approximation Register Analog-to-Digital Converter (SAR ADC) does this using a binary search algorithm where it tests each bit from the most significant bit to the least significant bit. Each bit produces a corresponding voltage (I'll explain below) using a Digital-to-Analog Converter (DAC), and a comparator checks whether the input voltage is greater than or equal to it. Based on the comparator's feedback, the controller decides whether to keep the bit as a 1 or reset it to 0, before moving to the next bit. 
 
-#### CONCEPT EXPLANATION AND LOGIC FLOW (for a complete beginner)
+#### CONCEPT EXPLANATION AND LOGIC FLOW
 
 Our flow consists of three main things:
 
@@ -52,7 +52,7 @@ Why I built an ASIC? Was gonna build an asic for HackClub asic, a friend mention
 
 #### What's NEXT?
 
-Right now, I'm using an external comparator and DAC because they deal with analog inputs which this Tiny tapeout template doesn't manage. If I'm able to sort things out soon enough, I'll finish an all-on-chip ASIC (meaning the comparator and DAC will all be on the same asic chip - which I already started by the way) and get it in for my Hack Club asic submission.
+Right now, I'm using an external comparator and DAC because they deal with analog inputs which this Tiny Tapeout template doesn't manage. If I'm able to sort things out soon enough, I'll finish an all-on-chip ASIC (meaning the comparator and DAC will all be on the same asic chip - which I already started by the way) and get it in for my Hack Club asic submission.
 
 I saw a few other makes for this smae asic project on the HC slack, and apparently some people be making CPUs *opens her eyes wide *! Just wait till I'm donw w exams bro :) Defo gonna give that a shot!
 
